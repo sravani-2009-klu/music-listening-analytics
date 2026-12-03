@@ -1,14 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="4e795a1e-5a54-4932-b099-c4c20f54c4ed" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/MusicListeningAnalytics.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-    </list>
+    <list default="true" id="4e795a1e-5a54-4932-b099-c4c20f54c4ed" name="Changes" comment="Initial commit" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -23,6 +19,65 @@
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0034201716629265" />
+      <entry key="MS500" value="1.4365994007153486" />
+      <entry key="S2" value="2.6282945633455164" />
+      <entry key="S5" value="3.618172768991124" />
+      <entry key="S10" value="4.1967752539364955" />
+      <entry key="S30" value="4.701607502858389" />
+      <entry key="S60" value="4.846546555515662" />
+      <entry key="M2" value="4.922173977286786" />
+      <entry key="M5" value="4.968601139664136" />
+      <entry key="M10" value="4.984255437084684" />
+      <entry key="M15" value="4.989493566055428" />
+      <entry key="M30" value="4.9947417463810115" />
+      <entry key="H1" value="4.997369612655716" />
+      <entry key="H2" value="4.998684491022351" />
+      <entry key="H4" value="4.999342166663311" />
+      <entry key="D1" value="4.999890350157635" />
+      <entry key="W1" value="4.999984335468547" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9427806778571443" />
+      <entry key="MS500" value="1.419603948003421" />
+      <entry key="S2" value="2.616412741046166" />
+      <entry key="S5" value="3.608319139181876" />
+      <entry key="S10" value="4.190096571067157" />
+      <entry key="S30" value="4.698840983285696" />
+      <entry key="S60" value="4.845083680891046" />
+      <entry key="M2" value="4.921421609822518" />
+      <entry key="M5" value="4.968295032471693" />
+      <entry key="M10" value="4.984101511799148" />
+      <entry key="M15" value="4.989390754617619" />
+      <entry key="M30" value="4.9946902431528555" />
+      <entry key="H1" value="4.997343836623211" />
+      <entry key="H2" value="4.998671596896344" />
+      <entry key="H4" value="4.999335718072226" />
+      <entry key="D1" value="4.999889275180165" />
+      <entry key="W1" value="4.999984181895138" />
+    </decayedShown>
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 7,
@@ -41,6 +96,11 @@
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "git-widget-placeholder": "master",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
     "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
   }
 }]]></component>
@@ -58,12 +118,25 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1796294647101</updated>
-      <workItem from="1796294648151" duration="234000" />
+      <workItem from="1796294648151" duration="639000" />
     </task>
+    <task id="LOCAL-00001" summary="Initial commit">
+      <option name="closed" value="true" />
+      <created>1796294982927</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1796294982927</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Initial commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="Initial commit" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/MusicListeningAnalytics$main.coverage" NAME="main Coverage Results" MODIFIED="1796294755175" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
